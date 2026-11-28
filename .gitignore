@@ -311,8 +311,6 @@ apps/faucet/real-src
 
 
 .qodo
-
-.zed/*
 cred*
 
 *.db
