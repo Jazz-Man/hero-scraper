@@ -1,0 +1,10 @@
+source: github
+tasks:
+    "11":
+        external_id: "11"
+        local_id: "001"
+        file_path: .taskmd/tasks/synced/001-sync-configuration-test.md
+        external_hash: e8030d7e56ed8389f6c4d4aa4c826b2f834ec4b4c81819ec2360a1c97ae8179e
+        local_hash: a8cf142d3607fb521387abd49fd01890cb199f1ca9ec34713b5f4e9ac2f71542
+        last_synced: 2026-11-10T14:05:13.100362+02:00
+last_sync: 2026-11-10T14:05:13.100362+02:00
