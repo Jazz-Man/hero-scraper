@@ -120,3 +120,4 @@ ignore:
     - .zig-cache
     - zig-out
     - qdrant_storage
+    - .taskmd
