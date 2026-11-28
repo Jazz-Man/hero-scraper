@@ -314,3 +314,5 @@ apps/faucet/real-src
 cred*
 
 *.db
+.grepai/*
+!.grepai/config.yaml
