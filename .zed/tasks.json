@@ -1,0 +1,51 @@
+[
+  {
+    "allow_concurrent_runs": false,
+    "args": ["--filter", "'@scraper/prisma'", "db:ui"],
+    "command": "bun",
+    "hide": "never",
+    "label": "prisma:ui",
+    "reveal": "always",
+    "reveal_target": "dock",
+    "use_new_terminal": false
+  },
+  {
+    "allow_concurrent_runs": false,
+    "args": ["--filter", "'@scraper/prisma'", "db:generate"],
+    "command": "bun",
+    "hide": "never",
+    "label": "prisma:generate",
+    "reveal": "always",
+    "reveal_target": "dock",
+    "use_new_terminal": false
+  },
+  {
+    "allow_concurrent_runs": false,
+    "args": ["cloud:start"],
+    "command": "bun",
+    "hide": "never",
+    "label": "cloud:start",
+    "reveal": "always",
+    "reveal_target": "dock",
+    "use_new_terminal": false
+  },
+  {
+    "allow_concurrent_runs": false,
+    "command": "${ZED_WORKTREE_ROOT}/reinstall.sh",
+    "hide": "on_success",
+    "label": "reinstall",
+    "reveal": "always",
+    "reveal_target": "dock",
+    "use_new_terminal": false
+  },
+  {
+    "allow_concurrent_runs": false,
+    "args": ["--no-daemon", "${ZED_WORKTREE_ROOT}/privoxy.conf"],
+    "command": "privoxy",
+    "hide": "never",
+    "label": "privoxy",
+    "reveal": "always",
+    "reveal_target": "dock",
+    "use_new_terminal": false
+  }
+]
